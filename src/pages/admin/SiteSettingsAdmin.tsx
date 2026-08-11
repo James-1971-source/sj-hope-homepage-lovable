@@ -504,8 +504,11 @@ export default function SiteSettingsAdmin() {
             </div>
             <div className="space-y-2">
               <Label htmlFor="contact_map_embed">지도 임베드 URL</Label>
-              <Input id="contact_map_embed" value={settings.contact_map_embed} onChange={(e) => update("contact_map_embed", e.target.value)} placeholder="https://map.naver.com/p/... 또는 카카오맵 임베드 URL" />
-              <p className="text-xs text-muted-foreground">네이버 지도 또는 카카오맵에서 '공유 → 임베드' URL을 복사하여 붙여넣으세요. 비워두면 기본 주소 기반 지도가 표시됩니다.</p>
+              <Input id="contact_map_embed" value={settings.contact_map_embed} onChange={(e) => update("contact_map_embed", e.target.value)} placeholder="https://www.google.com/maps?q=주소&hl=ko&z=17&output=embed" />
+              <p className="text-xs text-muted-foreground">
+                구글 지도 임베드 URL을 입력하세요 (예: <code className="text-primary">https://www.google.com/maps?q=주소&hl=ko&z=17&output=embed</code>).
+                <br />※ 네이버 지도는 iframe 삽입을 차단하므로 사용할 수 없습니다. 비워두면 위 푸터 주소 기준 구글 지도가 자동 표시됩니다.
+              </p>
             </div>
             <div className="space-y-2">
               <Label htmlFor="contact_transport">교통안내 (줄바꿈: Enter 사용)</Label>
