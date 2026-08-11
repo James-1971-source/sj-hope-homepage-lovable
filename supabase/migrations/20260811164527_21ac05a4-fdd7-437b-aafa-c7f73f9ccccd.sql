@@ -1,0 +1,1 @@
+update public.site_settings set value = 'https://www.google.com/maps?q=%EB%8C%80%EA%B5%AC%EC%8B%9C%20%EC%A4%91%EA%B5%AC%20%EB%8F%99%EB%8D%95%EB%A1%9C%20115&hl=ko&z=17&output=embed' where key = 'contact_map_embed';

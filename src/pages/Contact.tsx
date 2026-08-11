@@ -174,29 +174,23 @@ export default function Contact() {
               <h2 className="text-2xl font-bold text-foreground mb-6">오시는 길</h2>
               <div className="card-warm p-0 overflow-hidden">
                 <div className="aspect-[4/3]">
-                  {settings.contact_map_embed ? (
-                    <iframe
-                      src={settings.contact_map_embed}
-                      width="100%"
-                      height="100%"
-                      style={{ border: 0 }}
-                      allowFullScreen
-                      loading="lazy"
-                      referrerPolicy="no-referrer-when-downgrade"
-                      title="오시는 길 지도"
-                    />
-                  ) : (
-                    <iframe
-                      src="https://map.naver.com/p/search/%EB%8C%80%EA%B5%AC%EC%8B%9C%20%EC%A4%91%EA%B5%AC%20%EB%8F%99%EB%8D%95%EB%A1%9C%20115?c=15.00,0,0,0,dh"
-                      width="100%"
-                      height="100%"
-                      style={{ border: 0 }}
-                      allowFullScreen
-                      loading="lazy"
-                      title="오시는 길 지도"
-                    />
-                  )}
+                  <iframe
+                    src={
+                      settings.contact_map_embed ||
+                      `https://www.google.com/maps?q=${encodeURIComponent(
+                        settings.footer_address || "대구광역시 중구 동덕로 115"
+                      )}&hl=ko&z=17&output=embed`
+                    }
+                    width="100%"
+                    height="100%"
+                    style={{ border: 0 }}
+                    allowFullScreen
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    title="오시는 길 지도"
+                  />
                 </div>
+
                 {settings.contact_transport && (
                   <div className="p-4 bg-muted/50">
                     <p className="text-sm text-muted-foreground whitespace-pre-line">
