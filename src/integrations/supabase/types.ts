@@ -50,6 +50,57 @@ export type Database = {
         }
         Relationships: []
       }
+      chatbot_inquiries: {
+        Row: {
+          assignee: string | null
+          category: string
+          consent_checked: boolean
+          consent_text_version: string
+          contact: string
+          created_at: string
+          id: string
+          memo: string | null
+          message: string
+          name: string
+          page_url: string | null
+          source: string
+          status: string
+          updated_at: string
+        }
+        Insert: {
+          assignee?: string | null
+          category: string
+          consent_checked: boolean
+          consent_text_version?: string
+          contact: string
+          created_at?: string
+          id?: string
+          memo?: string | null
+          message: string
+          name: string
+          page_url?: string | null
+          source?: string
+          status?: string
+          updated_at?: string
+        }
+        Update: {
+          assignee?: string | null
+          category?: string
+          consent_checked?: boolean
+          consent_text_version?: string
+          contact?: string
+          created_at?: string
+          id?: string
+          memo?: string | null
+          message?: string
+          name?: string
+          page_url?: string | null
+          source?: string
+          status?: string
+          updated_at?: string
+        }
+        Relationships: []
+      }
       contact_messages: {
         Row: {
           created_at: string
